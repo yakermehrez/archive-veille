@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Veille stratégique</title>
+<title>Revue de presse</title>
 <script>(function(){var t="light";try{t=localStorage.getItem("veille-theme")||"light";}catch(e){}document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -458,7 +458,7 @@ h1,h2,h3{text-wrap:balance;margin:0}
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#" data-go="home"><span class="logo-mark">V</span><span><b>Veille stratégique</b><small>RAPPORT QUOTIDIEN</small></span></a>
+    <a class="logo" href="#" data-go="home"><span class="logo-mark">R</span><span><b>Revue de presse</b><small>RAPPORT QUOTIDIEN</small></span></a>
     <nav class="links" aria-label="Navigation principale">
       <a href="#" data-go="latest" id="lien-jour">Édition du jour</a>
       <a href="#archives" data-go="archives">Archives</a>
@@ -528,11 +528,11 @@ h1,h2,h3{text-wrap:balance;margin:0}
   <footer class="foot">
     <div class="wrap">
       <div class="foot-top">
-        <div class="foot-about"><span class="logo"><span class="logo-mark">V</span><span><b>Veille stratégique</b><small>RAPPORT QUOTIDIEN</small></span></span>
+        <div class="foot-about"><span class="logo"><span class="logo-mark">R</span><span><b>Revue de presse</b><small>RAPPORT QUOTIDIEN</small></span></span>
           <p>Rapport généré automatiquement à partir de sources publiques. Les synthèses et analyses sont rédigées par une IA et renvoient toujours vers l’article d’origine.</p></div>
         <div class="foot-col"><b>Navigation</b><a href="#" data-go="latest">Édition du jour</a><a href="#archives" data-go="archives">Archives</a></div>
       </div>
-      <div class="foot-bot"><span>© <span id="annee"></span> Veille stratégique · usage interne</span><span class="mono" id="foot-maj"></span></div>
+      <div class="foot-bot"><span>© <span id="annee"></span> Revue de presse · usage interne</span><span class="mono" id="foot-maj"></span></div>
     </div>
   </footer>
 </main>
@@ -697,7 +697,7 @@ function montrer(vue) {
     $("home").hidden = ed; $("edition").hidden = !ed;
     var v = ed ? $("edition") : $("home");
     v.classList.remove("view-enter"); void v.offsetWidth; v.classList.add("view-enter");
-    if (!ed) { document.title = "Veille stratégique"; armReveals($("home")); }
+    if (!ed) { document.title = "Revue de presse"; armReveals($("home")); }
   }
   etat.vue = vue;
   majPdf($("pdf"), ed ? etat.edition : null);
@@ -974,7 +974,7 @@ function ouvrir(id, theme) {
 function dessinerEdition(ed) {
   var actifs = ed.themes.filter(function (t) { return t.articles.length; });
   var src = ed.sources || { total: 0, ok: 0, echecs: [] };
-  document.title = "Veille du " + ed.jour + " " + ed.mois + " " + ed.annee + " (" + horaire(ed) + ")";
+  document.title = "Revue de presse du " + ed.jour + " " + ed.mois + " " + ed.annee + " (" + horaire(ed) + ")";
   $("crumb-d").textContent = maj(ed.jour_semaine) + " " + ed.jour + " " + ed.mois + " " + ed.annee;
   $("ed-day").textContent = (ed.jour < 10 ? "0" : "") + ed.jour;
   $("ed-ey").textContent = maj(ed.jour_semaine) + " · édition de " + horaire(ed);
