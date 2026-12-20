@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-20-15h45",
+  "libelle": "dimanche 20 décembre 2026, 15 h 45",
+  "total": 2,
+  "date": "2026-12-20",
+  "heure": 15,
+  "minute": 45,
+  "horaire": "15 h 45",
+  "jour": 20,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "dimanche",
+  "pdf": "pdf/2026-12-20-15h45.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Le ministre d’Etat, ministre des Hydrocarbures, Mohamed Arkab, s'est entretenu dimanche avec le secrétaire d’Etat adjoint américain aux Affaires du Proche-Orient, Donald Blome, en présence du PDG de Sonatrach, Nour Eddine Daoudi."
+ },
+ {
   "id": "2026-12-20-14h00",
   "libelle": "dimanche 20 décembre 2026, 14 h",
   "total": 0,
