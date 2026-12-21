@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-21-08h00",
+  "libelle": "lundi 21 décembre 2026, 8 h",
+  "total": 22,
+  "date": "2026-12-21",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 21,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-21-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 5
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 6
+   }
+  ],
+  "extrait": "Une analyse de l'ISPI menée par Luca Raineri positionne l'Algérie au centre du projet de gazoduc transsaharien reliant le Nigeria à l'Europe via le Niger, avec une capacité prévue entre 20 et 30 milliards de mètres cubes par an."
+ },
+ {
   "id": "2026-12-20-15h45",
   "libelle": "dimanche 20 décembre 2026, 15 h 45",
   "total": 2,
