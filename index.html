@@ -280,6 +280,8 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .verif-toggle[aria-expanded="true"] span{transform:rotate(90deg)}
 .verif-box{display:grid;gap:10px}
 .verif-box p{margin:0;font-size:13px;color:var(--muted)}
+.nonret{display:grid;gap:10px;padding-top:14px;border-top:1px solid var(--line)}
+.nonret .verif-toggle{font-weight:600}
 .trans{background:var(--paper-2);border-radius:20px;padding:18px;display:grid;gap:10px;font-size:12.6px;color:var(--muted);line-height:1.5}
 .trans b{color:var(--text);font-size:13px;display:flex;gap:8px;align-items:center}
 .trans b i{width:8px;height:8px;border-radius:50%;background:var(--live)}
@@ -1137,7 +1139,7 @@ function article(a, k, t, anc) {
 function themeBlock(t, ti, limite) {
   var anc = "t" + ti, s = el("section", "theme"); s.style.setProperty("--c", t.c);
   var h = el("div", "theme-h"), sc = portee(t.nom);
-  h.appendChild(el("p", "eyebrow", (sc ? sc + " · " : "") + pluriel(t.articles.length, "article")));
+  h.appendChild(el("p", "eyebrow", (sc ? sc + " · " : "") + (t.articles.length ? pluriel(t.articles.length, "article") : "aucun article retenu")));
   h.appendChild(el("h2", null, t.nom)); s.appendChild(h);
   if (t.synthese) {
     var sy = el("div", "syn"), sh = el("div", "syn-h");
@@ -1150,20 +1152,41 @@ function themeBlock(t, ti, limite) {
   }
   var list = el("div", "arts"), montres = limite ? t.articles.slice(0, limite) : t.articles;
   montres.forEach(function (a, k) { list.appendChild(article(a, k, t, anc)); });
-  s.appendChild(list);
+  if (t.articles.length) s.appendChild(list);
   if (limite && t.articles.length > limite) {
     var mo = el("button", "showall", "Lire les " + t.articles.length + " articles de « " + t.nom + " »"); mo.type = "button";
     mo.addEventListener("click", function () { choisir(t.nom); }); s.appendChild(mo);
   }
+  var nr = t.non_retenus || [];
+  if (nr.length) s.appendChild(nonRetenus(t, anc));
   return s;
+}
+
+// articles contenant des mots-cles mais non retenus par l'IA : presentes comme les autres
+// articles (resume, mots-cles, « Aussi couvert par »...), dans une rubrique repliee
+function nonRetenus(t, anc) {
+  var nr = t.non_retenus, box = el("div", "nonret");
+  var bt = el("button", "verif-toggle"); bt.type = "button"; bt.setAttribute("aria-expanded", "false");
+  bt.appendChild(document.createTextNode("Articles liés à vos mots-clés, non retenus par l’IA · " + nr.length)); bt.appendChild(el("span", null, "›"));
+  var vb = el("div", "verif-box"); vb.hidden = true;
+  vb.appendChild(el("p", null, "Ces articles contiennent vos mots-clés, mais l’IA a jugé que leur sujet ne correspond pas à vos axes. Ils sont présentés ici pour que vous puissiez en juger vous-même."));
+  var list = el("div", "arts");
+  nr.forEach(function (a, k) { list.appendChild(article(a, k, t, anc + "n")); });
+  vb.appendChild(list);
+  bt.addEventListener("click", function () { vb.hidden = !vb.hidden; bt.setAttribute("aria-expanded", String(!vb.hidden)); });
+  box.appendChild(bt); box.appendChild(vb);
+  return box;
 }
 
 function renderReading(anime) {
   var ed = etat.edition, R = $("reading"); R.textContent = "";
   var actifs = ed.themes.filter(function (t) { return t.articles.length; });
-  if (!actifs.length) { R.appendChild(el("p", "vide", "Aucune nouvelle actualité n’a été retenue depuis l’édition précédente. Les sources ont été consultées, mais aucun article publié depuis ne correspond à vos axes de veille. Le détail des articles examinés figure dans « Tri des articles », en bas de page. La prochaine édition reprendra normalement.")); return; }
-  if (etat.theme === TOUTES) {
-    actifs.forEach(function (t, i) { var b = themeBlock(t, ed.themes.indexOf(t), 3); b.style.setProperty("--i", Math.min(i, 4)); R.appendChild(b); });
+  // thematique sans article retenu mais avec des articles a mots-cles non retenus : montree aussi
+  var visibles = ed.themes.filter(function (t) { return t.articles.length || (t.non_retenus || []).length; });
+  if (!actifs.length) R.appendChild(el("p", "vide", "Aucune nouvelle actualité n’a été retenue depuis l’édition précédente. Les sources ont été consultées, mais aucun article publié depuis ne correspond à vos axes de veille. Le détail des articles examinés figure dans « Tri des articles », en bas de page. La prochaine édition reprendra normalement."));
+  if (!visibles.length) return;
+  if (etat.theme === TOUTES || !actifs.length) {
+    visibles.forEach(function (t, i) { var b = themeBlock(t, ed.themes.indexOf(t), 3); b.style.setProperty("--i", Math.min(i, 4)); R.appendChild(b); });
   } else {
     var t = actifs.filter(function (x) { return x.nom === etat.theme; })[0];
     if (!t) { etat.theme = TOUTES; return renderReading(anime); }
