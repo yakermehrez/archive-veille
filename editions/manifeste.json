@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-22-14h00",
+  "libelle": "mardi 22 décembre 2026, 14 h",
+  "total": 11,
+  "date": "2026-12-22",
+  "heure": 14,
+  "minute": 0,
+  "horaire": "14 h",
+  "jour": 22,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "mardi",
+  "pdf": "pdf/2026-12-22-14h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 5
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 2
+   }
+  ],
+  "extrait": "Industrie ferroviaire : l'Algérie et Siemens Mobility explorent les pistes de partenariat 2026-12-22"
+ },
+ {
   "id": "2026-12-22-08h00",
   "libelle": "mardi 22 décembre 2026, 8 h",
   "total": 25,
