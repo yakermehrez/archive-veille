@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-24-14h00",
+  "libelle": "jeudi 24 décembre 2026, 14 h",
+  "total": 11,
+  "date": "2026-12-24",
+  "heure": 14,
+  "minute": 0,
+  "horaire": "14 h",
+  "jour": 24,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "jeudi",
+  "pdf": "pdf/2026-12-24-14h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 2
+   }
+  ],
+  "extrait": "L'Algérie amorce la phase préparatoire d'un projet stratégique dédié au lithium sous la supervision d'une équipe technique spécialisée et du ministre de l'Énergie et des Énergies renouvelables, Mourad Adjal."
+ },
+ {
   "id": "2026-12-24-08h00",
   "libelle": "jeudi 24 décembre 2026, 8 h",
   "total": 25,
