@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-24-08h00",
+  "libelle": "jeudi 24 décembre 2026, 8 h",
+  "total": 25,
+  "date": "2026-12-24",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 24,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "jeudi",
+  "pdf": "pdf/2026-12-24-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 8
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 3
+   }
+  ],
+  "extrait": "En 2025, le marché chinois des camions lourds a atteint environ 230 000 ventes de véhicules à zéro émission, soit une pénétration de 29 %, principalement dans les activités de court distance à itinéraires fixes."
+ },
+ {
   "id": "2026-12-23-14h00",
   "libelle": "mercredi 23 décembre 2026, 14 h",
   "total": 14,
