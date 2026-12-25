@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-25-08h00",
+  "libelle": "vendredi 25 décembre 2026, 8 h",
+  "total": 16,
+  "date": "2026-12-25",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 25,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "vendredi",
+  "pdf": "pdf/2026-12-25-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 2
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 2
+   }
+  ],
+  "extrait": "Le ministre de l'Energie et des Energies renouvelables, Mourad Adjal, a detaille jeudi à Alger les actions publiques visant à developper l'approvisionnement en electricite et en gaz dans l'extreme Sud et les zones frontalieres."
+ },
+ {
   "id": "2026-12-24-14h00",
   "libelle": "jeudi 24 décembre 2026, 14 h",
   "total": 11,
