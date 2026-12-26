@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-26-08h00",
+  "libelle": "samedi 26 décembre 2026, 8 h",
+  "total": 12,
+  "date": "2026-12-26",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 26,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2026-12-26-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Le ministre de l'Énergie et des Énergies renouvelables, Mourad Adjal, a fait le point sur le développement de la couverture en électricité et en gaz dans l'extrême Sud et les zones frontalières lors d'une intervention à…"
+ },
+ {
   "id": "2026-12-25-14h00",
   "libelle": "vendredi 25 décembre 2026, 14 h",
   "total": 5,
