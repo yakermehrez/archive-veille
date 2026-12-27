@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-27-08h00",
+  "libelle": "dimanche 27 décembre 2026, 8 h",
+  "total": 15,
+  "date": "2026-12-27",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 27,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "dimanche",
+  "pdf": "pdf/2026-12-27-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 6
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Le ministre de l'Industrie, Farid Kourtel, a mis en avant l'importance capitale du plan de renforcement du tissu industriel pour l'implantation des industries stratégiques."
+ },
+ {
   "id": "2026-12-26-14h00",
   "libelle": "samedi 26 décembre 2026, 14 h",
   "total": 2,
