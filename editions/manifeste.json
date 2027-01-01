@@ -1,5 +1,79 @@
 [
  {
+  "id": "2027-01-01-08h00",
+  "libelle": "vendredi 1 janvier 2027, 8 h",
+  "total": 9,
+  "date": "2027-01-01",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 1,
+  "mois": "janvier",
+  "annee": 2027,
+  "jour_semaine": "vendredi",
+  "pdf": "pdf/2027-01-01-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 3
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Une réunion de coordination multisectorielle s'est tenue à Alger, jeudi, sous la direction de la ministre déléguée chargée des Collectivités locales, Fouzia Naama."
+ },
+ {
   "id": "2026-12-31-14h00",
   "libelle": "jeudi 31 décembre 2026, 14 h",
   "total": 13,
