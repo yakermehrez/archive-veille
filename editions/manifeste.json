@@ -1,5 +1,79 @@
 [
  {
+  "id": "2027-01-01-14h00",
+  "libelle": "vendredi 1 janvier 2027, 14 h",
+  "total": 4,
+  "date": "2027-01-01",
+  "heure": 14,
+  "minute": 0,
+  "horaire": "14 h",
+  "jour": 1,
+  "mois": "janvier",
+  "annee": 2027,
+  "jour_semaine": "vendredi",
+  "pdf": "pdf/2027-01-01-14h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 2
+   }
+  ],
+  "extrait": "Le ministere de l'Industrie a enclenche l'operation de declaration de la production pour le deuxieme semestre 2026 via la plateforme numerique PRODNAT."
+ },
+ {
   "id": "2027-01-01-08h00",
   "libelle": "vendredi 1 janvier 2027, 8 h",
   "total": 9,
