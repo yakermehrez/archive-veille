@@ -1,5 +1,79 @@
 [
  {
+  "id": "2027-01-02-14h00",
+  "libelle": "samedi 2 janvier 2027, 14 h",
+  "total": 3,
+  "date": "2027-01-02",
+  "heure": 14,
+  "minute": 0,
+  "horaire": "14 h",
+  "jour": 2,
+  "mois": "janvier",
+  "annee": 2027,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2027-01-02-14h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "La loi de finances 2027, parue au Journal officiel le 30 décembre 2026, fixe de nouvelles dispositions pour l'importation de véhicules en Algérie en accordant une tolérance de six mois pour le dédouanement des unités dépassant la…"
+ },
+ {
   "id": "2027-01-02-08h00",
   "libelle": "samedi 2 janvier 2027, 8 h",
   "total": 9,
